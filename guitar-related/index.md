@@ -719,7 +719,7 @@ Layla, darling, won't you ease my worried mind?
 
 Akira Yamaoka
 
-<iframe width="560" height="315"  src="//player.bilibili.com/player.html?isOutside=true&aid=639054242&bvid=BV1ZY4y1r7Mk&cid=719300765&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe width="560" height="315"  src="//player.bilibili.com/player.html?isOutside=true&amp;aid=639054242&amp;bvid=BV1ZY4y1r7Mk&amp;cid=719300765&amp;p=1&amp;autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allow="autoplay 'none'" allowfullscreen="true"></iframe>
 
 [【游戏杂谈】于寂静岭处听惊雷！- 游戏作曲家 山冈晃 - 游戏作曲家列传 EP3](https://www.bilibili.com/video/BV1ZY4y1r7Mk)
 
@@ -741,7 +741,7 @@ Em7 -> A7sus4 -> Em7 -> A7sus4
 
 [Pink Floyd "Wish You Were Here" Complete Guitar Lesson](https://www.youtube.com/watch?v=4m1T4v9bIds)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4m1T4v9bIds?si=9LVdKqbHGFlaTddA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4m1T4v9bIds?si=9LVdKqbHGFlaTddA&amp;autoplay=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay 'none'; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Tom's Diner - Suzanne Vega
 
@@ -813,7 +813,7 @@ It's time to catch the train
 
 #### 现场视频
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TSi6LJck_bQ?si=Jwb8bnUOQ5mXJEyx&amp;start=3122" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/TSi6LJck_bQ?si=Jwb8bnUOQ5mXJEyx&amp;start=3122&amp;autoplay=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay 'none'; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 [Suzanne Vega - Live at the Duo Music Exchange - 1st April 2005](https://www.youtube.com/watch?v=TSi6LJck_bQ)
 
@@ -904,6 +904,8 @@ E|-------------------------|-------------------------|-
 2. **用一对乐句练制音。** 单练第 7 小节第一拍的四弦 `2–1–0` 接五弦 4 品。小指按下五弦 4 品时，让指腹轻触四弦，收住刚弹过的空弦 D，听清后面的 C♯。连上第 8 小节，再把手型从五、四弦移到四、三弦，弹第 15–16 小节。
 3. **把反复的两个出口分开练。** 先循环「第 85 小节 → 第一结尾 85a → 第 75 小节」，再练「第 85 小节 → 第二结尾 86 → 第 87 小节」。单练最后三个 A 时，每个音只响半拍，手上止音，脚继续打完两拍。
 4. **按乐句提速。** 每次取两小节，连弹三遍，确认每拍第一个音对准节拍器、换弦处也能听清，再加 4 BPM。若某次总在同一个位置抢拍，就只取换弦前后各两个音，回到能弹匀的速度再接回整句。
+
+[《野蜂飞舞》180 BPM 吉他高速练习（附六线谱） · 从 01:14 开始](https://www.bilibili.com/video/BV17pPMz5Emk/?t=74)
 
 #### 单吉他六线谱
 
